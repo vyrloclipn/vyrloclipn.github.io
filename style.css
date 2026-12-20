@@ -1,0 +1,12 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #0E0B16; color: #E9E6F2; font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 80px; }
+.brand { font: 800 28px/1 "Segoe UI", system-ui, sans-serif; color: #fff; margin: 0 0 32px; }
+.brand span { color: #22E3A6; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; color: #fff; }
+h2 { font-size: 18px; margin: 32px 0 8px; color: #fff; }
+.date { color: #9A93AE; margin: 0 0 24px; }
+a { color: #A78BFA; }
+a:hover { color: #22E3A6; }
+li { margin-bottom: 8px; }
+.links { margin-top: 32px; }
